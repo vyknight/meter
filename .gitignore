@@ -1,0 +1,4 @@
+.venv/
+samples/
+.DS_Store
+/TestRecordingOut.mp3
