@@ -1,3 +1,4 @@
 praat-parselmouth
 numpy
 soundfile
+sounddevice>=0.5,<1
